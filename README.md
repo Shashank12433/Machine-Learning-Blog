@@ -78,11 +78,11 @@ comparison tables and real-world applications.
 
 ## 👨‍💻 Author
 
-**Shashank Rocky**
+**Shashank Gali**
 
 Machine Learning and AI Enthusiast
 
-[Medium Profile](https://medium.com/@shashankrocky9177)
+[Medium Profile](https://medium.com/@shashank9177)
 
 ## 🏫 Institution
 
