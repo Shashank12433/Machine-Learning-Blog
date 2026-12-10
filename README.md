@@ -16,7 +16,7 @@ comparison tables and real-world applications.
 
 ## 🔗 Published Medium Article
 
-[![Read on Medium](https://medium.com/@shashank9177/beyond-if-else-understanding-how-machines-actually-learn-e27347348fa7?sharedUserId=shashank9177)
+📖 [Read the Complete Technical Blog on Medium](https://medium.com/@shashank9177/beyond-if-else-understanding-how-machines-actually-learn-e27347348fa7)
 
 ## 📚 Topics Covered
 
