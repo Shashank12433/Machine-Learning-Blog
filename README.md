@@ -7,7 +7,7 @@
 
 ## 📖 About This Repository
 
-This repository contains my Machine Learning Assignment 02,
+This repository contains my Machine Learning Blog,
 completed as part of my learning journey at Innomatics Research Labs.
 
 The objective is to explain Machine Learning fundamentals
@@ -16,7 +16,7 @@ comparison tables and real-world applications.
 
 ## 🔗 Published Medium Article
 
-[![Read on Medium](https://img.shields.io/badge/Read%20on-Medium-black?style=for-the-badge&logo=medium)](https://medium.com/@shashankrocky9177/beyond-if-else-understanding-how-machines-actually-learn-e27347348fa7)
+[![Read on Medium](https://medium.com/@shashank9177/beyond-if-else-understanding-how-machines-actually-learn-e27347348fa7?sharedUserId=shashank9177)
 
 ## 📚 Topics Covered
 
